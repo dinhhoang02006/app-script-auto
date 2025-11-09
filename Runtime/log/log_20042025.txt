@@ -1,0 +1,18 @@
+------------- NEW LOG START AT 10:33:42 -------------
+[10:33:47 : System.AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. ---> System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   at 22A7DC3F.C2B2A38F(Object 28B93E38, Int32 829AC20C)
+   --- End of inner exception stack trace ---
+---> (Inner Exception #0) System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   at 22A7DC3F.C2B2A38F(Object 28B93E38, Int32 829AC20C)<---
+
+------------- NEW LOG START AT 10:35:29 -------------
+[10:35:34 : System.AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. ---> System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   at 22A7DC3F.C2B2A38F(Object 28B93E38, Int32 829AC20C)
+   --- End of inner exception stack trace ---
+---> (Inner Exception #0) System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.
+   at System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   at 22A7DC3F.C2B2A38F(Object 28B93E38, Int32 829AC20C)<---
+

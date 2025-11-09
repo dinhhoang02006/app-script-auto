@@ -1,0 +1,61 @@
+------------- NEW LOG START AT 03:55:04 -------------
+[03:56:00 : System.ArgumentNullException: Value cannot be null.
+Parameter name: source
+   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable`1 source, Func`2 predicate)
+   at (IEnumerable`1 , Func`2 )
+--- End of stack trace from previous location where exception was thrown ---
+   at 35256535.16AA9B26.CA25C10A(Object C417D6B0)
+   at 35256535.128CA61A(Object 92AFA082, Int32 470BB91E)
+   at 35256535.C19BF728()
+   at 35256535.48AC8425(Object 8B9E7B2B, Int32 D08B11A0)
+--- End of stack trace from previous location where exception was thrown ---
+   at 35256535.16AA9B26.CA25C10A(Object C417D6B0)
+   at 35256535.48AC8425(Object 8B9E7B2B, Int32 D08B11A0)
+   at 35256535.C204B73E()
+   at 35256535.A0B64E0A(Object 2899A62A, Int32 7E18C40D)
+--- End of stack trace from previous location where exception was thrown ---
+   at 35256535.16AA9B26.CA25C10A(Object C417D6B0)
+   at 35256535.A0B64E0A(Object 2899A62A, Int32 7E18C40D)
+   at 54B83B1F.9E167E3D()
+   at D6061D9E.8C98700D.5AA28020()
+   at System.Threading.Tasks.Task.InnerInvoke()
+   at System.Threading.Tasks.Task.Execute()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at (TaskAwaiter& )
+   at D6061D9E.FBA79C15.F98A2CB0()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.<>c.<ThrowAsync>b__6_0(Object state)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+[03:56:33 : System.ArgumentNullException: Value cannot be null.
+Parameter name: source
+   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable`1 source, Func`2 predicate)
+   at (IEnumerable`1 , Func`2 )
+--- End of stack trace from previous location where exception was thrown ---
+   at 35256535.16AA9B26.CA25C10A(Object C417D6B0)
+   at 35256535.128CA61A(Object 92AFA082, Int32 470BB91E)
+   at 35256535.C19BF728()
+   at 35256535.48AC8425(Object 8B9E7B2B, Int32 D08B11A0)
+--- End of stack trace from previous location where exception was thrown ---
+   at 35256535.16AA9B26.CA25C10A(Object C417D6B0)
+   at 35256535.48AC8425(Object 8B9E7B2B, Int32 D08B11A0)
+   at 35256535.C204B73E()
+   at 35256535.A0B64E0A(Object 2899A62A, Int32 7E18C40D)
+--- End of stack trace from previous location where exception was thrown ---
+   at 35256535.16AA9B26.CA25C10A(Object C417D6B0)
+   at 35256535.A0B64E0A(Object 2899A62A, Int32 7E18C40D)
+   at 54B83B1F.9E167E3D()
+   at D6061D9E.8C98700D.5AA28020()
+   at System.Threading.Tasks.Task.InnerInvoke()
+   at System.Threading.Tasks.Task.Execute()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at (TaskAwaiter& )
+   at D6061D9E.FBA79C15.F98A2CB0()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.AsyncMethodBuilderCore.<>c.<ThrowAsync>b__6_0(Object state)
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
